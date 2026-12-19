@@ -1,12 +1,12 @@
 # ⚡ Agent Skills Hub
 
-A curated, production-grade collection of **31 specialized AI Agent Skills** for Google Antigravity, Claude Code, Codex, and any AI agent tool implementing the open `skills` standard.
+A curated, production-grade collection of **32 specialized AI Agent Skills** for Google Antigravity, Claude Code, Codex, and any AI agent tool implementing the open `skills` standard.
 
 ---
 
 ## 📂 Explore By Category
 
-Browse the skills collection organized into 6 dedicated categories:
+Browse the skills collection organized into 7 dedicated categories:
 
 | Category | Skills Count | Description | Browse Folder |
 | :--- | :---: | :--- | :---: |
@@ -16,13 +16,14 @@ Browse the skills collection organized into 6 dedicated categories:
 | **🖼️ Visual Media & Generation** | 3 | Section-by-section web image direction, mobile mockups & image-to-code | [Explore Category](categories/04-visual-media-generation/) |
 | **✂️ Ponytail (Anti-Overengineering)** | 6 | Senior dev YAGNI philosophy: cut bloat, delete complexity & audit debt | [Explore Category](categories/05-ponytail-simplicity/) |
 | **🛠️ Developer Tools** | 4 | Code completion enforcement, Sonner toasts, prototyping & Swift 6 | [Explore Category](categories/06-developer-tools/) |
+| **🧭 Startup & Strategy** | 1 | Evidence-based startup discovery, 4U/3D/3Up validation, unit economics & red-teaming | [Explore Category](categories/07-startup-and-strategy/) |
 
 ---
 
 ## 🚀 Quick Install
 
 ### Install Entire Skills Pack
-Install all 31 skills from this repository into any local project:
+Install all 32 skills from this repository into any local project:
 ```bash
 npx skills add shashikant649sharma/my-agent-skills
 ```
@@ -46,14 +47,17 @@ npx skills add shashikant649sharma/my-agent-skills --skill gpt-taste
 # Anti-Overengineering
 npx skills add shashikant649sharma/my-agent-skills --skill ponytail
 npx skills add shashikant649sharma/my-agent-skills --skill ponytail-audit
+
+# Startup & Strategy
+npx skills add shashikant649sharma/my-agent-skills --skill venture-crucible
 ```
 
 ---
 
-## 📚 Complete Skills Index (31 Skills)
+## 📚 Complete Skills Index (32 Skills)
 
 <details open>
-<summary><b>Click to expand full index of all 31 skills</b></summary>
+<summary><b>Click to expand full index of all 32 skills</b></summary>
 
 ### 1. UI & Design Engineering ([📁 View Folder](categories/01-ui-design-engineering/))
 - **[`design-taste-frontend`](skills/design-taste-frontend/SKILL.md)**: Anti-slop frontend engineering for landing pages, portfolios, and redesigns.
@@ -98,6 +102,9 @@ npx skills add shashikant649sharma/my-agent-skills --skill ponytail-audit
 - **[`prototype`](skills/prototype/SKILL.md)**: Fast interactive prototyping workflow with live visual variant pickers.
 - **[`write-swift`](skills/write-swift/SKILL.md)**: Modern Swift 6 development patterns (value types, data-race safety, concurrency).
 
+### 7. Startup & Strategy ([📁 View Folder](categories/07-startup-and-strategy/))
+- **[`venture-crucible`](skills/venture-crucible/SKILL.md)**: 18-phase evidence-based startup discovery & validation framework (4U, 3D, 3Up, FBC Trap, moats, unit economics, red-teaming).
+
 </details>
 
 ---
@@ -119,7 +126,9 @@ my-agent-skills/
 │   │   └── README.md
 │   ├── 05-ponytail-simplicity/
 │   │   └── README.md
-│   └── 06-developer-tools/
+│   ├── 06-developer-tools/
+│   │   └── README.md
+│   └── 07-startup-and-strategy/
 │       └── README.md
 └── skills/                        # Flat Skill Packages (Engine-Compatible)
     ├── animate/
@@ -128,7 +137,9 @@ my-agent-skills/
     │   └── SKILL.md
     ├── design-taste-frontend/
     │   └── SKILL.md
-    ├── ... (all 31 skill folders)
+    ├── venture-crucible/
+    │   └── SKILL.md
+    ├── ... (all 32 skill folders)
 ```
 
 This dual-layer structure gives you:
